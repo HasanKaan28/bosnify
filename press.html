@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bosnify – Press & Partnerships</title>
+<meta name="description" content="Bosnify press kit, official brand assets, key facts, and partnership contact.">
+<link rel="canonical" href="https://bosnify.app/press">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bosnify">
+<meta property="og:title" content="Bosnify – Press & Partnerships">
+<meta property="og:description" content="Bosnify press kit, official brand assets, key facts, and partnership contact.">
+<meta property="og:url" content="https://bosnify.app/press">
+<meta property="og:image" content="https://bosnify.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bosnify — Learn Bosnian with illustrated lessons and stories">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bosnify – Press & Partnerships">
+<meta name="twitter:description" content="Bosnify press kit, official brand assets, key facts, and partnership contact.">
+<meta name="twitter:image" content="https://bosnify.app/og-image.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="preload" href="/fonts/Baloo2_800ExtraBold.woff2?v=4d6224ad" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800; font-display: swap; src: url(/fonts/Baloo2_800ExtraBold.woff2?v=4d6224ad) format('woff2'); }
+@font-face { font-family: 'Nunito'; font-weight: 400; font-display: swap; src: url(/fonts/Nunito_400Regular.woff2?v=ecb9d721) format('woff2'); }
+@font-face { font-family: 'Nunito'; font-weight: 700; font-display: swap; src: url(/fonts/Nunito_700Bold.woff2?v=342f19c2) format('woff2'); }
+@font-face { font-family: 'Nunito'; font-weight: 800; font-display: swap; src: url(/fonts/Nunito_800ExtraBold.woff2?v=25863a2d) format('woff2'); }
+
+:root {
+  --white: #ffffff; --text: #3c3c3c; --muted: #777777; --line: #e5e5e5;
+  /* Bosnify's own: the wordmark blue, the yolk, the river, the cream paper */
+  --blue: #3f78c4; --blue-dark: #2f5f9e; --blue-soft: #e3effb;
+  --yolk: #f4b52a; --yolk-dark: #c98d10; --yolk-soft: #fff4d8;
+  --river: #4fb6b1; --paper: #fdf8ef;
+  --display: 'Baloo 2', 'Nunito', system-ui, sans-serif;
+  --body: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--white); color: var(--text); font: 400 18px/1.6 var(--body); overflow-x: hidden; }
+img { display: block; max-width: 100%; }
+a { color: var(--blue); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 10px; }
+.wrap { width: min(1080px, 100% - 32px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--display); font-weight: 800; margin: 0; line-height: 1.1; }
+
+/* chunky buttons: a solid colour standing on a darker edge */
+.btn {
+  display: flex; align-items: center; justify-content: center; min-height: 50px; padding: 12px 24px;
+  border-radius: 16px; border: 2px solid transparent; border-bottom-width: 5px;
+  font: 800 15px/1.2 var(--body); letter-spacing: .8px; text-transform: uppercase; text-decoration: none; text-align: center;
+  transition: transform .1s ease-out, border-bottom-width .1s ease-out, filter .15s ease;
+}
+.btn:hover { filter: brightness(1.05); }
+.btn:active { transform: translateY(3px); border-bottom-width: 2px; }
+.btn.primary { background: var(--yolk); border-color: var(--yolk); border-bottom-color: var(--yolk-dark); color: #3a2a06; }
+.btn.secondary { background: var(--white); border-color: var(--line); color: var(--blue); }
+.btn.on-blue { background: var(--white); border-color: var(--white); border-bottom-color: #c9d9ee; color: var(--blue); }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+
+/* header: the wordmark; a get-the-app button once the hero has gone */
+.top { position: sticky; top: 0; z-index: 20; background: var(--white); }
+.top.scrolled { box-shadow: 0 2px 0 var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 14px; height: 72px; }
+.brand { display: flex; align-items: center; gap: 8px; color: var(--blue); text-decoration: none; font: 800 32px/1 var(--display); letter-spacing: -.6px; }
+.brand img { width: 44px; height: 44px; }
+.top .right { margin-left: auto; display: flex; align-items: center; gap: 14px; }
+.top .cta { min-height: 42px; padding: 8px 18px; font-size: 13px; display: none; }
+.top.scrolled .cta { display: flex; }
+
+/* hero: a cluster of characters beside the promise */
+.hero { padding: 40px 0 56px; }
+.hero .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; min-height: calc(100vh - 220px); }
+.cluster { position: relative; aspect-ratio: 1; max-width: 480px; width: 100%; justify-self: center; }
+.cluster img { position: absolute; }
+.cluster .main { width: 58%; left: 21%; top: 20%; z-index: 2; }
+.cluster .a { width: 30%; left: 0; top: 4%; }
+.cluster .b { width: 27%; right: 2%; top: 0; }
+.cluster .c { width: 28%; right: 0; bottom: 8%; z-index: 3; }
+.cluster .d { width: 24%; left: 2%; bottom: 6%; z-index: 3; }
+.cluster .e { width: 16%; left: 40%; top: 0; }
+.cluster .f { width: 15%; left: 44%; bottom: 0; z-index: 3; }
+@media (prefers-reduced-motion: no-preference) {
+  .cluster img:not(.main) { animation: bob 5s ease-in-out infinite alternate; }
+  .cluster .b, .cluster .d { animation-delay: -2.5s; }
+  .cluster .e, .cluster .c { animation-duration: 6s; }
+}
+@keyframes bob { from { translate: 0 0; } to { translate: 0 -10px; } }
+.promise { text-align: center; max-width: 440px; justify-self: center; }
+.promise h1 { font-size: clamp(30px, 3.4vw, 40px); color: var(--text); margin-bottom: 30px; }
+.promise .buttons { display: grid; gap: 12px; max-width: 340px; margin: 0 auto; }
+.promise small { display: block; color: var(--muted); font-size: 14px; margin-top: 14px; }
+
+/* the strip of interface languages, each with its costume chick */
+.langs { border-top: 2px solid var(--line); }
+.langs .wrap { display: flex; justify-content: center; gap: 8px 30px; flex-wrap: wrap; padding: 16px 0; }
+.langs div { display: flex; align-items: center; gap: 8px; font: 800 14px/1 var(--body); letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
+.langs img { width: 40px; height: 40px; object-fit: contain; }
+
+/* the alternating sections */
+.feature { padding: 88px 0; }
+.feature .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.feature.flip .text { order: 2; }
+.feature h2 { font-size: clamp(38px, 4.6vw, 56px); color: var(--blue); text-transform: lowercase; margin-bottom: 18px; }
+.feature p { color: var(--muted); font-size: 19px; margin: 0; max-width: 30em; }
+.feature p b { color: var(--blue); }
+.art { position: relative; justify-self: center; width: min(420px, 100%); }
+.device { width: 62%; margin: 0 auto; border-radius: 30px; border: 8px solid #2d2d2d; overflow: hidden; background: var(--paper); box-shadow: 0 24px 50px rgba(30, 30, 50, .16); }
+.device img { width: 100%; aspect-ratio: 390 / 844; object-fit: cover; object-position: top; }
+.art .sticker { position: absolute; width: 36%; filter: drop-shadow(0 8px 10px rgba(30, 30, 50, .14)); }
+.art .s1 { left: -4%; bottom: 6%; }
+.art .s2 { right: -6%; top: 8%; width: 30%; }
+.art .s3 { right: -2%; bottom: -2%; width: 28%; }
+.art.trail .device { border-color: var(--blue-dark); }
+
+/* the coloured band */
+.band { background: var(--blue-soft); padding: 96px 0; position: relative; overflow: hidden; text-align: center; }
+.band h2 { font-size: clamp(38px, 5vw, 64px); color: var(--blue); text-transform: lowercase; margin-bottom: 14px; }
+.band p { color: #4b5f78; max-width: 32em; margin: 0 auto 30px; }
+.band .stores { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.store { display: flex; flex-direction: column; align-items: flex-start; min-width: 190px; padding: 10px 20px; border-radius: 14px; background: #1f1f24; color: var(--white); text-align: left; }
+.store small { font-size: 12px; opacity: .8; font-weight: 700; }
+.store b { font: 800 20px/1.2 var(--body); }
+.band .float { position: absolute; width: 120px; opacity: .95; }
+.band .f1 { left: 4%; top: 14%; } .band .f2 { right: 5%; top: 10%; width: 110px; }
+.band .f3 { left: 9%; bottom: 8%; width: 96px; } .band .f4 { right: 10%; bottom: 10%; width: 104px; }
+.band .inner { position: relative; z-index: 1; }
+
+/* promises */
+.promises { padding: 80px 0 40px; }
+.promises h2 { font-size: clamp(32px, 4vw, 46px); color: var(--blue); text-transform: lowercase; text-align: center; margin-bottom: 36px; }
+.promises .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.promises .grid > div { border: 2px solid var(--line); border-bottom-width: 5px; border-radius: 18px; padding: 22px 24px; }
+.promises b { display: block; font: 800 24px/1.2 var(--display); color: var(--text); margin-bottom: 6px; }
+.promises p { margin: 0; color: var(--muted); font-size: 17px; }
+.promises .links { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+.promises .links .btn { min-width: 220px; }
+
+/* feedback */
+.feedback { padding: 40px 0 80px; }
+.feedback .wrap { max-width: 640px; }
+.feedback h2 { font-size: clamp(32px, 4vw, 46px); color: var(--blue); text-transform: lowercase; text-align: center; margin-bottom: 10px; }
+.feedback .wrap > p { text-align: center; color: var(--muted); font-size: 18px; margin: 0 0 24px; }
+#feedback-form { display: grid; gap: 10px; border: 2px solid var(--line); border-bottom-width: 5px; border-radius: 20px; padding: 24px; background: var(--white); }
+#feedback-form label { font: 800 16px/1.2 var(--display); color: var(--text); }
+#feedback-form textarea, #feedback-form input[type=email] { font: inherit; font-size: 17px; border: 2px solid var(--line); border-radius: 14px; padding: 12px 14px; background: #fdf8ef; color: var(--text); resize: vertical; }
+#feedback-form textarea:focus, #feedback-form input:focus { outline: 3px solid var(--yolk); outline-offset: 1px; }
+#feedback-form .btn { justify-self: start; min-width: 180px; margin-top: 6px; }
+#feedback-form .hidden { display: none; }
+#feedback-form .status { margin: 0; font-weight: 700; min-height: 1.4em; }
+#feedback-form .status.ok { color: #2f7d5c; } #feedback-form .status.bad { color: #e2432a; }
+
+/* policy pages */
+.doc { padding: 40px 0 20px; }
+.doc .wrap { max-width: 800px; }
+.doc h1 { font-size: clamp(36px, 5vw, 52px); color: var(--blue); margin-bottom: 8px; }
+.updated { color: var(--muted); font-weight: 700; margin: 0 0 26px; font-size: 16px; }
+.summary { background: var(--yolk-soft); border: 2px solid #f3dfa8; border-bottom-width: 5px; border-radius: 20px; padding: 18px 26px; margin-bottom: 30px; }
+.summary h2 { font-size: 24px; color: var(--text); margin-bottom: 6px; }
+.summary ul { margin: 0; padding-left: 20px; }
+.summary li { margin: 5px 0; font-weight: 700; }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 30px; }
+.action { border: 2px solid var(--line); border-bottom-width: 5px; border-radius: 20px; padding: 20px 24px; }
+.action h2 { font-size: 24px; color: var(--text); margin-bottom: 8px; }
+.action ol { margin: 0; padding-left: 22px; font-weight: 700; }
+.action p { margin: 0 0 14px; color: var(--muted); }
+article { border-top: 2px solid var(--line); padding-top: 8px; }
+article h2 { font-size: 28px; color: var(--text); margin: 34px 0 10px; }
+article p, article li { color: #4b4b4b; }
+article li { margin: 6px 0; }
+.table { overflow-x: auto; margin: 14px 0 20px; border: 2px solid var(--line); border-radius: 16px; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
+th, td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 2px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+th { background: #f7f7f7; font-weight: 800; }
+
+/* press & partnerships */
+.press-hero { padding: 48px 0 24px; }
+.press-hero .wrap, .press-sec .wrap { max-width: 920px; }
+.press-hero h1 { font-size: clamp(36px, 5vw, 54px); color: var(--blue); margin-bottom: 12px; }
+.press-hero p { color: var(--muted); font-size: 19px; max-width: 40em; margin: 0; }
+.press-sec { padding: 26px 0; }
+.press-sec h2 { font-size: clamp(26px, 3.4vw, 34px); color: var(--text); margin-bottom: 16px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.stat { border: 2px solid var(--line); border-bottom-width: 5px; border-radius: 20px; padding: 20px 22px; background: var(--white); }
+.stat strong { display: block; font: 800 30px/1.1 var(--display); color: var(--blue); margin-bottom: 4px; }
+.stat > span { display: block; font: 800 15px/1.3 var(--body); color: var(--text); }
+.stat small { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
+.assets { display: grid; grid-template-columns: 1fr 1.6fr; gap: 18px; }
+.asset-card { display: flex; flex-direction: column; border: 2px solid var(--line); border-bottom-width: 5px; border-radius: 20px; padding: 18px; background: var(--white); gap: 14px; }
+.asset-preview { display: flex; align-items: center; justify-content: center; border-radius: 14px; background: var(--paper); border: 2px solid var(--line); padding: 16px; min-height: 262px; }
+.asset-preview img { max-height: 190px; width: auto; border-radius: 12px; }
+.asset-preview.wide { padding: 12px; }
+.asset-preview.wide img { width: 100%; height: auto; max-height: 248px; object-fit: contain; border-radius: 10px; }
+.asset-meta b { display: block; font: 800 18px/1.2 var(--display); color: var(--text); }
+.asset-meta small { color: var(--muted); font-size: 14px; font-weight: 700; }
+.asset-card .btn { margin-top: auto; min-height: 44px; font-size: 13px; }
+.swatches { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 16px; }
+.swatch { border: 2px solid var(--line); border-bottom-width: 4px; border-radius: 16px; overflow: hidden; background: var(--white); }
+.swatch i { display: block; height: 56px; border-bottom: 2px solid var(--line); }
+.swatch div { padding: 10px 12px; }
+.swatch b { display: block; font-size: 14px; color: var(--text); }
+.swatch code { font: 700 13px/1.2 ui-monospace, SFMono-Regular, Consolas, monospace; color: var(--muted); }
+.partner-box { border: 2px solid #f3dfa8; border-bottom-width: 5px; border-radius: 22px; background: var(--yolk-soft); padding: 28px 30px; display: grid; grid-template-columns: 1.5fr auto; gap: 24px; align-items: center; }
+.partner-box h2 { margin: 0 0 8px; color: var(--text); font-size: 28px; }
+.partner-box p { margin: 0; color: #4b4b4b; font-size: 17px; }
+.partner-contacts { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; font-weight: 700; color: var(--text); }
+.partner-box .btn { min-width: 220px; }
+
+/* 404 */
+.notfound { padding: 72px 0 40px; text-align: center; }
+.notfound .wrap { max-width: 520px; }
+.notfound img { width: 160px; height: auto; margin: 0 auto 14px; }
+.notfound .code { font: 800 18px/1 var(--body); letter-spacing: 2px; color: var(--blue); text-transform: uppercase; margin-bottom: 6px; }
+.notfound h1 { font-size: clamp(32px, 4.5vw, 44px); color: var(--text); margin-bottom: 10px; }
+.notfound p { color: var(--muted); font-size: 18px; margin: 0 0 26px; }
+.notfound .btn { display: inline-flex; min-width: 210px; }
+
+/* footer under a wave */
+footer { margin-top: 80px; background: var(--blue); color: var(--white); position: relative; }
+footer .wave { position: absolute; top: -59px; left: 0; width: 100%; height: 60px; display: block; }
+footer .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 56px 0 30px; }
+footer h3 { font: 800 18px/1.2 var(--body); margin: 0 0 12px; }
+footer ul { list-style: none; margin: 0; padding: 0; }
+footer li { margin: 6px 0; }
+footer a { color: #e6eefa; text-decoration: none; font-weight: 700; font-size: 15px; }
+footer a:hover { text-decoration: underline; }
+footer .label { color: #cfe0f5; font-size: 13px; font-weight: 700; display: block; margin-top: 8px; }
+footer .bottom { border-top: 2px solid rgba(255, 255, 255, .25); padding: 18px 0 30px; font-size: 14px; color: #d6e3f5; }
+
+@media (max-width: 860px) {
+  .hero .wrap, .feature .wrap { grid-template-columns: 1fr; gap: 28px; min-height: 0; }
+  .feature.flip .text { order: 0; }
+  .feature { padding: 56px 0; text-align: center; }
+  .feature p { margin: 0 auto; }
+  .cluster { max-width: 360px; }
+  .promises .grid, .actions, .stats, .assets, .partner-box { grid-template-columns: 1fr; }
+  .swatches { grid-template-columns: repeat(2, 1fr); }
+  .partner-box .btn { justify-self: start; }
+  footer .cols { grid-template-columns: 1fr 1fr; }
+  .band .float { width: 70px; opacity: .6; }
+}
+@media (max-width: 520px) {
+  body { font-size: 17px; }
+  .brand { font-size: 28px; }
+  .top .cta { display: none !important; }
+  .langs .wrap { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; padding-inline: 4px; }
+  .langs div { flex: none; }
+  .band { padding: 64px 0; }
+  .band .float { display: none; }
+  footer .cols { grid-template-columns: 1fr; }
+  th, td { padding: 9px 10px; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/mascot.webp?v=b387ee76" alt="">Bosnify</a>
+    <div class="right">
+      <a class="btn primary cta" href="/#get"><span>Get the app</span></a>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="press-hero">
+  <div class="wrap">
+    <h1>Press & Partnerships</h1>
+    <p>Bosnify is an independent Bosnian language learning app built in Sarajevo following a university beginners’ curriculum. Below are key facts, official brand assets, and direct contacts for media, schools, and partnerships.</p>
+  </div>
+</section>
+
+<section class="press-sec">
+  <div class="wrap">
+    <h2>At a glance</h2>
+    <div class="stats">
+      <div class="stat"><strong>6</strong><span><span>Interface languages</span></span><small>EN · TR · DE · IT · ZH · AR</small></div>
+      <div class="stat"><strong>30</strong><span><span>Illustrated Bosnian stories</span></span><small><span>Everyday dialogues and checks</span></small></div>
+      <div class="stat"><strong>1,348</strong><span><span>Natural audio recordings</span></span><small><span>Words and story lines</span></small></div>
+      <div class="stat"><strong>A1</strong><span><span>University-aligned curriculum</span></span><small><span>Structured step-by-step lessons</span></small></div>
+      <div class="stat"><strong>Android &amp; iOS</strong><span><span>Platforms</span></span><small><span>Google Play closed test · iOS soon</span></small></div>
+      <div class="stat"><strong>100% Free</strong><span><span>Zero ads, zero tracking</span></span><small><span>No analytics or data sales</span></small></div>
+    </div>
+  </div>
+</section>
+
+<section class="press-sec">
+  <div class="wrap">
+    <h2>Brand assets</h2>
+    <div class="assets">
+      <div class="asset-card">
+        <div class="asset-preview"><img src="/icon.png" alt="Bosnify app icon"></div>
+        <div class="asset-meta"><b><span>App icon</span></b><small>512 × 512 px · PNG</small></div>
+        <a class="btn secondary" href="/icon.png" download="bosnify-icon-512.png"><span>Download icon</span></a>
+      </div>
+      <div class="asset-card">
+        <div class="asset-preview wide"><img src="/og-image.png" alt="Bosnify press banner"></div>
+        <div class="asset-meta"><b><span>Social / Press banner</span></b><small>1200 × 630 px · PNG</small></div>
+        <a class="btn secondary" href="/og-image.png" download="bosnify-banner-1200x630.png"><span>Download banner</span></a>
+      </div>
+    </div>
+    <div class="swatches" aria-label="Brand colors">
+      <div class="swatch"><i style="background:#3f78c4"></i><div><b>Bosnify Blue</b><code>#3f78c4</code></div></div>
+      <div class="swatch"><i style="background:#f4b52a"></i><div><b>Yolk Yellow</b><code>#f4b52a</code></div></div>
+      <div class="swatch"><i style="background:#4fb6b1"></i><div><b>River Teal</b><code>#4fb6b1</code></div></div>
+      <div class="swatch"><i style="background:#fdf8ef"></i><div><b>Warm Paper</b><code>#fdf8ef</code></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="press-sec">
+  <div class="wrap">
+    <div class="partner-box">
+      <div>
+        <h2>Partnerships, schools & media</h2>
+        <p>For university collaborations, student communities, cultural sponsorships, and press inquiries, reach out directly.</p>
+        <div class="partner-contacts">
+          <span><span>Founder & Partnerships:</span> <a href="mailto:kaan@bosnify.app">kaan@bosnify.app</a></span>
+          <span><span>User Support:</span> <a href="mailto:support@bosnify.app">support@bosnify.app</a></span>
+        </div>
+      </div>
+      <a class="btn primary" href="mailto:kaan@bosnify.app?subject=Bosnify%20%E2%80%93%20Partnership%20%2F%20Press"><span>Email partnerships</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C 240 0 480 0 720 30 C 960 60 1200 60 1440 10 L1440 60 Z" fill="#3f78c4"/></svg>
+  <div class="wrap">
+    <div class="cols">
+      <div><h3>Bosnify</h3><ul>
+        <li><a href="/"><span>Home</span></a></li>
+        <li><a href="/#how"><span>How it works</span></a></li>
+        <li><a href="/#get"><span>Get the app</span></a></li>
+        <li><a href="/press"><span>Press & Partnerships</span></a></li></ul></div>
+      <div><h3><span>Privacy</span></h3><ul>
+        <li><a href="/privacy"><span>Privacy policy</span></a></li>
+        <li><a href="/delete-account"><span>Delete your account</span></a></li></ul></div>
+      <div><h3><span>Contact</span></h3><ul>
+        <li><a href="/#feedback"><span>Feedback</span></a></li>
+        <li><span class="label"><span>Support</span></span><a href="mailto:support@bosnify.app">support@bosnify.app</a></li>
+        <li><span class="label"><span>Partnerships</span></span><a href="mailto:kaan@bosnify.app">kaan@bosnify.app</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2026 Bosnify · an independent, free app for learning Bosnian.</span></div>
+  </div>
+</footer>
+<script>
+(function () {
+  var top = document.querySelector('.top');
+  var hero = document.querySelector('.hero');
+  if (!top) return;
+  if (hero && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) { top.classList.toggle('scrolled', !entries[0].isIntersecting); }).observe(hero);
+  } else {
+    top.classList.add('scrolled');
+  }
+})();
+(function () {
+  var form = document.getElementById('feedback-form');
+  if (!form) return;
+  var status = form.querySelector('.status');
+  var button = form.querySelector('button');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var message = form.message.value.trim();
+    if (!message || form.botcheck.checked) return;
+    var body = { access_key: form.dataset.key, subject: 'Bosnify feedback (site, ' + form.dataset.lang + ')',
+      from_name: 'Bosnify site', message: message };
+    if (form.email.value.trim()) body.replyto = form.email.value.trim();
+    status.className = 'status'; status.textContent = status.dataset.sending; button.disabled = true;
+    fetch('https://api.web3forms.com/submit', { method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().then(function (d) { return r.ok && d && d.success; }); })
+      .catch(function () { return false; })
+      .then(function (ok) {
+        button.disabled = false;
+        status.className = 'status ' + (ok ? 'ok' : 'bad');
+        status.textContent = ok ? status.dataset.sent : status.dataset.failed;
+        if (ok) form.reset();
+      });
+  });
+})();
+</script>
+</body>
+</html>

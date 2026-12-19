@@ -5,17 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bosnify – Learn Bosnian</title>
 <meta name="description" content="Learn Bosnian with a little chick: free lessons and stories, no ads.">
+<link rel="canonical" href="https://bosnify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bosnify">
 <meta property="og:title" content="Bosnify – Learn Bosnian">
 <meta property="og:description" content="Learn Bosnian with a little chick: free lessons and stories, no ads.">
-<meta property="og:image" content="https://bosnify.app/icon.png">
+<meta property="og:url" content="https://bosnify.app/">
+<meta property="og:image" content="https://bosnify.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bosnify — Learn Bosnian with illustrated lessons and stories">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bosnify – Learn Bosnian">
+<meta name="twitter:description" content="Learn Bosnian with a little chick: free lessons and stories, no ads.">
+<meta name="twitter:image" content="https://bosnify.app/og-image.png">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="icon.png">
-<link rel="preload" href="fonts/Baloo2_800ExtraBold.woff2?v=4d6224ad" as="font" type="font/woff2" crossorigin>
+<link rel="icon" type="image/png" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="preload" href="/fonts/Baloo2_800ExtraBold.woff2?v=4d6224ad" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Bosnify", "url": "https://bosnify.app/", "logo": "https://bosnify.app/icon.png", "email": "support@bosnify.app", "contactPoint": [{"@type": "ContactPoint", "contactType": "customer support", "email": "support@bosnify.app"}, {"@type": "ContactPoint", "contactType": "partnerships", "email": "kaan@bosnify.app"}]}, {"@type": "MobileApplication", "name": "Bosnify", "url": "https://bosnify.app/", "applicationCategory": "EducationalApplication", "operatingSystem": "Android, iOS", "inLanguage": ["en", "tr", "de", "it", "zh", "ar"], "description": "Learn Bosnian step by step with illustrated words, natural audio recordings, short stories set in Bosnia, and a weekly league.", "image": "https://bosnify.app/og-image.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script>
 <style>
-@font-face { font-family: 'Baloo 2'; font-weight: 800; font-display: swap; src: url(fonts/Baloo2_800ExtraBold.woff2?v=4d6224ad) format('woff2'); }
-@font-face { font-family: 'Nunito'; font-weight: 400; font-display: swap; src: url(fonts/Nunito_400Regular.woff2?v=ecb9d721) format('woff2'); }
-@font-face { font-family: 'Nunito'; font-weight: 700; font-display: swap; src: url(fonts/Nunito_700Bold.woff2?v=342f19c2) format('woff2'); }
-@font-face { font-family: 'Nunito'; font-weight: 800; font-display: swap; src: url(fonts/Nunito_800ExtraBold.woff2?v=25863a2d) format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; font-display: swap; src: url(/fonts/Baloo2_800ExtraBold.woff2?v=4d6224ad) format('woff2'); }
+@font-face { font-family: 'Nunito'; font-weight: 400; font-display: swap; src: url(/fonts/Nunito_400Regular.woff2?v=ecb9d721) format('woff2'); }
+@font-face { font-family: 'Nunito'; font-weight: 700; font-display: swap; src: url(/fonts/Nunito_700Bold.woff2?v=342f19c2) format('woff2'); }
+@font-face { font-family: 'Nunito'; font-weight: 800; font-display: swap; src: url(/fonts/Nunito_800ExtraBold.woff2?v=25863a2d) format('woff2'); }
 
 :root {
   --white: #ffffff; --text: #3c3c3c; --muted: #777777; --line: #e5e5e5;
@@ -166,6 +179,48 @@ th, td { text-align: left; vertical-align: top; padding: 12px 14px; border-botto
 tr:last-child td { border-bottom: 0; }
 th { background: #f7f7f7; font-weight: 800; }
 
+/* press & partnerships */
+.press-hero { padding: 48px 0 24px; }
+.press-hero .wrap, .press-sec .wrap { max-width: 920px; }
+.press-hero h1 { font-size: clamp(36px, 5vw, 54px); color: var(--blue); margin-bottom: 12px; }
+.press-hero p { color: var(--muted); font-size: 19px; max-width: 40em; margin: 0; }
+.press-sec { padding: 26px 0; }
+.press-sec h2 { font-size: clamp(26px, 3.4vw, 34px); color: var(--text); margin-bottom: 16px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.stat { border: 2px solid var(--line); border-bottom-width: 5px; border-radius: 20px; padding: 20px 22px; background: var(--white); }
+.stat strong { display: block; font: 800 30px/1.1 var(--display); color: var(--blue); margin-bottom: 4px; }
+.stat > span { display: block; font: 800 15px/1.3 var(--body); color: var(--text); }
+.stat small { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
+.assets { display: grid; grid-template-columns: 1fr 1.6fr; gap: 18px; }
+.asset-card { display: flex; flex-direction: column; border: 2px solid var(--line); border-bottom-width: 5px; border-radius: 20px; padding: 18px; background: var(--white); gap: 14px; }
+.asset-preview { display: flex; align-items: center; justify-content: center; border-radius: 14px; background: var(--paper); border: 2px solid var(--line); padding: 16px; min-height: 262px; }
+.asset-preview img { max-height: 190px; width: auto; border-radius: 12px; }
+.asset-preview.wide { padding: 12px; }
+.asset-preview.wide img { width: 100%; height: auto; max-height: 248px; object-fit: contain; border-radius: 10px; }
+.asset-meta b { display: block; font: 800 18px/1.2 var(--display); color: var(--text); }
+.asset-meta small { color: var(--muted); font-size: 14px; font-weight: 700; }
+.asset-card .btn { margin-top: auto; min-height: 44px; font-size: 13px; }
+.swatches { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 16px; }
+.swatch { border: 2px solid var(--line); border-bottom-width: 4px; border-radius: 16px; overflow: hidden; background: var(--white); }
+.swatch i { display: block; height: 56px; border-bottom: 2px solid var(--line); }
+.swatch div { padding: 10px 12px; }
+.swatch b { display: block; font-size: 14px; color: var(--text); }
+.swatch code { font: 700 13px/1.2 ui-monospace, SFMono-Regular, Consolas, monospace; color: var(--muted); }
+.partner-box { border: 2px solid #f3dfa8; border-bottom-width: 5px; border-radius: 22px; background: var(--yolk-soft); padding: 28px 30px; display: grid; grid-template-columns: 1.5fr auto; gap: 24px; align-items: center; }
+.partner-box h2 { margin: 0 0 8px; color: var(--text); font-size: 28px; }
+.partner-box p { margin: 0; color: #4b4b4b; font-size: 17px; }
+.partner-contacts { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; font-weight: 700; color: var(--text); }
+.partner-box .btn { min-width: 220px; }
+
+/* 404 */
+.notfound { padding: 72px 0 40px; text-align: center; }
+.notfound .wrap { max-width: 520px; }
+.notfound img { width: 160px; height: auto; margin: 0 auto 14px; }
+.notfound .code { font: 800 18px/1 var(--body); letter-spacing: 2px; color: var(--blue); text-transform: uppercase; margin-bottom: 6px; }
+.notfound h1 { font-size: clamp(32px, 4.5vw, 44px); color: var(--text); margin-bottom: 10px; }
+.notfound p { color: var(--muted); font-size: 18px; margin: 0 0 26px; }
+.notfound .btn { display: inline-flex; min-width: 210px; }
+
 /* footer under a wave */
 footer { margin-top: 80px; background: var(--blue); color: var(--white); position: relative; }
 footer .wave { position: absolute; top: -59px; left: 0; width: 100%; height: 60px; display: block; }
@@ -175,6 +230,7 @@ footer ul { list-style: none; margin: 0; padding: 0; }
 footer li { margin: 6px 0; }
 footer a { color: #e6eefa; text-decoration: none; font-weight: 700; font-size: 15px; }
 footer a:hover { text-decoration: underline; }
+footer .label { color: #cfe0f5; font-size: 13px; font-weight: 700; display: block; margin-top: 8px; }
 footer .bottom { border-top: 2px solid rgba(255, 255, 255, .25); padding: 18px 0 30px; font-size: 14px; color: #d6e3f5; }
 
 @media (max-width: 860px) {
@@ -183,7 +239,9 @@ footer .bottom { border-top: 2px solid rgba(255, 255, 255, .25); padding: 18px 0
   .feature { padding: 56px 0; text-align: center; }
   .feature p { margin: 0 auto; }
   .cluster { max-width: 360px; }
-  .promises .grid, .actions { grid-template-columns: 1fr; }
+  .promises .grid, .actions, .stats, .assets, .partner-box { grid-template-columns: 1fr; }
+  .swatches { grid-template-columns: repeat(2, 1fr); }
+  .partner-box .btn { justify-self: start; }
   footer .cols { grid-template-columns: 1fr 1fr; }
   .band .float { width: 70px; opacity: .6; }
 }
@@ -203,7 +261,7 @@ footer .bottom { border-top: 2px solid rgba(255, 255, 255, .25); padding: 18px 0
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/"><img src="img/mascot.webp?v=b387ee76" alt="">Bosnify</a>
+    <a class="brand" href="/"><img src="/img/mascot.webp?v=b387ee76" alt="">Bosnify</a>
     <div class="right">
       <a class="btn primary cta" href="/#get"><span>Get the app</span></a>
     </div>
@@ -214,13 +272,13 @@ footer .bottom { border-top: 2px solid rgba(255, 255, 255, .25); padding: 18px 0
 <section class="hero">
   <div class="wrap">
     <div class="cluster" aria-hidden="true">
-      <img class="main" src="img/mascot.webp?v=b387ee76" alt="">
-      <img class="a" src="img/friend-highfive.webp?v=9120b510" alt="">
-      <img class="b" src="img/chest-open.webp?v=4576bdfe" alt="">
-      <img class="c" src="img/story-daily.webp?v=850cca27" alt="">
-      <img class="d" src="img/lang-tr.webp?v=cdc4bb80" alt="">
-      <img class="e" src="img/icon-flame.webp?v=1b54771f" alt="">
-      <img class="f" src="img/reward-boost.webp?v=afdef786" alt="">
+      <img class="main" src="/img/mascot.webp?v=b387ee76" alt="">
+      <img class="a" src="/img/friend-highfive.webp?v=9120b510" alt="">
+      <img class="b" src="/img/chest-open.webp?v=4576bdfe" alt="">
+      <img class="c" src="/img/story-daily.webp?v=850cca27" alt="">
+      <img class="d" src="/img/lang-tr.webp?v=cdc4bb80" alt="">
+      <img class="e" src="/img/icon-flame.webp?v=1b54771f" alt="">
+      <img class="f" src="/img/reward-boost.webp?v=afdef786" alt="">
     </div>
     <div class="promise">
       <h1>The cutest way to learn Bosnian, as easy as playing a game!</h1>
@@ -235,48 +293,48 @@ footer .bottom { border-top: 2px solid rgba(255, 255, 255, .25); padding: 18px 0
 
 <nav class="langs" aria-label="Interface languages">
   <div class="wrap">
-    <div><img src="img/lang-tr.webp?v=cdc4bb80" alt="">Türkçe</div>
-    <div><img src="img/lang-en.webp?v=aadcd4eb" alt="">English</div>
-    <div><img src="img/lang-de.webp?v=a582b64c" alt="">Deutsch</div>
-    <div><img src="img/lang-it.webp?v=c71aa34b" alt="">Italiano</div>
-    <div><img src="img/lang-zh.webp?v=8c10c834" alt=""><span lang="zh">中文</span></div>
-    <div><img src="img/lang-ar.webp?v=f1722d63" alt=""><span lang="ar" dir="rtl">العربية</span></div>
+    <div><img src="/img/lang-tr.webp?v=cdc4bb80" alt="">Türkçe</div>
+    <div><img src="/img/lang-en.webp?v=aadcd4eb" alt="">English</div>
+    <div><img src="/img/lang-de.webp?v=a582b64c" alt="">Deutsch</div>
+    <div><img src="/img/lang-it.webp?v=c71aa34b" alt="">Italiano</div>
+    <div><img src="/img/lang-zh.webp?v=8c10c834" alt=""><span lang="zh">中文</span></div>
+    <div><img src="/img/lang-ar.webp?v=f1722d63" alt=""><span lang="ar" dir="rtl">العربية</span></div>
   </div>
 </nav>
 
 <section class="feature" id="how">
   <div class="wrap">
     <div class="text"><h2>short. fun. free.</h2><p>Each lesson takes a few minutes: new words with pictures, matching, typing and listening. You hear every word <b>spoken in Bosnian</b>, and the lessons follow the order of <b>a university beginners’ course</b>.</p></div>
-    <div class="art" aria-hidden="true"><div class="device"><img src="img/shot-lesson.webp?v=89fb4537" alt="" loading="lazy"></div><img class="sticker s1" src="img/mascot-teach.webp?v=bb1d5a58" alt="" loading="lazy"><img class="sticker s2" src="img/quest-lessons.webp?v=0d500f59" alt="" loading="lazy"></div>
+    <div class="art" aria-hidden="true"><div class="device"><img src="/img/shot-lesson.webp?v=89fb4537" alt="" loading="lazy"></div><img class="sticker s1" src="/img/mascot-teach.webp?v=bb1d5a58" alt="" loading="lazy"><img class="sticker s2" src="/img/quest-lessons.webp?v=0d500f59" alt="" loading="lazy"></div>
   </div>
 </section>
 
 <section class="feature flip">
   <div class="wrap">
     <div class="text"><h2>talk through stories</h2><p>Order at a café, shop at the market, chat with family. Two questions wait at the end of each short dialogue, and <b>a new story opens every day</b>.</p></div>
-    <div class="art" aria-hidden="true"><div class="device"><img src="img/shot-stories.webp?v=96917b9c" alt="" loading="lazy"></div><img class="sticker s1" src="img/unit-u5.webp?v=c198cd35" alt="" loading="lazy"><img class="sticker s2" src="img/story-daily.webp?v=850cca27" alt="" loading="lazy"></div>
+    <div class="art" aria-hidden="true"><div class="device"><img src="/img/shot-stories.webp?v=96917b9c" alt="" loading="lazy"></div><img class="sticker s1" src="/img/unit-u5.webp?v=c198cd35" alt="" loading="lazy"><img class="sticker s2" src="/img/story-daily.webp?v=850cca27" alt="" loading="lazy"></div>
   </div>
 </section>
 
 <section class="feature">
   <div class="wrap">
     <div class="text"><h2>stay motivated</h2><p>Daily quests, a reward chest, <b>a 10-minute 2x XP boost</b> and a weekly league. Add friends, send each other worms and <b>keep your streaks going together</b>.</p></div>
-    <div class="art" aria-hidden="true"><div class="device"><img src="img/shot-party.webp?v=af8ad1ca" alt="" loading="lazy"></div><img class="sticker s1" src="img/chest-open.webp?v=4576bdfe" alt="" loading="lazy"><img class="sticker s2" src="img/icon-flame.webp?v=1b54771f" alt="" loading="lazy"><img class="sticker s3" src="img/friend-highfive.webp?v=9120b510" alt="" loading="lazy"></div>
+    <div class="art" aria-hidden="true"><div class="device"><img src="/img/shot-party.webp?v=af8ad1ca" alt="" loading="lazy"></div><img class="sticker s1" src="/img/chest-open.webp?v=4576bdfe" alt="" loading="lazy"><img class="sticker s2" src="/img/icon-flame.webp?v=1b54771f" alt="" loading="lazy"><img class="sticker s3" src="/img/friend-highfive.webp?v=9120b510" alt="" loading="lazy"></div>
   </div>
 </section>
 
 <section class="feature flip">
   <div class="wrap">
     <div class="text"><h2>walk across Bosnia</h2><p>Your learning path runs from Sarajevo to Višegrad: <b>Baščaršija, the Mostar bridge, the Kravice falls, Jajce and the Drina</b>. Every unit takes you somewhere new.</p></div>
-    <div class="art trail" aria-hidden="true"><div class="device"><img src="img/shot-path.webp?v=267f40e9" alt="" loading="lazy"></div><img class="sticker s1" src="img/unit-c1.webp?v=77c18f4a" alt="" loading="lazy"><img class="sticker s2" src="img/unit-c13.webp?v=2f8697d6" alt="" loading="lazy"></div>
+    <div class="art trail" aria-hidden="true"><div class="device"><img src="/img/shot-path.webp?v=267f40e9" alt="" loading="lazy"></div><img class="sticker s1" src="/img/unit-c1.webp?v=77c18f4a" alt="" loading="lazy"><img class="sticker s2" src="/img/unit-c13.webp?v=2f8697d6" alt="" loading="lazy"></div>
   </div>
 </section>
 
 <section class="band" id="get">
-  <img class="float f1" src="img/mascot-cheer.webp?v=94af2cab" alt="" aria-hidden="true">
-  <img class="float f2" src="img/reward-xp.webp?v=a2244a28" alt="" aria-hidden="true">
-  <img class="float f3" src="img/lang-de.webp?v=a582b64c" alt="" aria-hidden="true">
-  <img class="float f4" src="img/lang-it.webp?v=c71aa34b" alt="" aria-hidden="true">
+  <img class="float f1" src="/img/mascot-cheer.webp?v=94af2cab" alt="" aria-hidden="true">
+  <img class="float f2" src="/img/reward-xp.webp?v=a2244a28" alt="" aria-hidden="true">
+  <img class="float f3" src="/img/lang-de.webp?v=a582b64c" alt="" aria-hidden="true">
+  <img class="float f4" src="/img/lang-it.webp?v=c71aa34b" alt="" aria-hidden="true">
   <div class="wrap inner">
     <h2>learn anytime, anywhere</h2>
     <p>Bosnify is coming soon to Google Play and the App Store. The download links will be here as soon as it is out.</p>
@@ -326,13 +384,15 @@ footer .bottom { border-top: 2px solid rgba(255, 255, 255, .25); padding: 18px 0
       <div><h3>Bosnify</h3><ul>
         <li><a href="/"><span>Home</span></a></li>
         <li><a href="/#how"><span>How it works</span></a></li>
-        <li><a href="/#get"><span>Get the app</span></a></li></ul></div>
+        <li><a href="/#get"><span>Get the app</span></a></li>
+        <li><a href="/press"><span>Press & Partnerships</span></a></li></ul></div>
       <div><h3><span>Privacy</span></h3><ul>
         <li><a href="/privacy"><span>Privacy policy</span></a></li>
         <li><a href="/delete-account"><span>Delete your account</span></a></li></ul></div>
       <div><h3><span>Contact</span></h3><ul>
         <li><a href="/#feedback"><span>Feedback</span></a></li>
-        <li><a href="mailto:support@bosnify.app">support@bosnify.app</a></li></ul></div>
+        <li><span class="label"><span>Support</span></span><a href="mailto:support@bosnify.app">support@bosnify.app</a></li>
+        <li><span class="label"><span>Partnerships</span></span><a href="mailto:kaan@bosnify.app">kaan@bosnify.app</a></li></ul></div>
     </div>
     <div class="bottom"><span>© 2026 Bosnify · an independent, free app for learning Bosnian.</span></div>
   </div>
